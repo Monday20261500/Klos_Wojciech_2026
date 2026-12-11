@@ -1,3 +1,4 @@
 Zawartość klas na diagramiwe wyczerpująca, warto jednak uzupełn ic typy atrybutów i metod.
 Relacje umieszczone na diagramie n ie zostały nazwane, stąd problemy z interpretacja zależności liczbowych.
 Kierunek zaproponowanej relacji Nauczyciel - Kurs nakazywałby postawic "1" przy Nauczycielu, nie odwrotnie.
+Z kolei, relacja agregacji Sala - Kurs prosiłaby się o postawienie 1..* lub 0..* przy Kursie.
