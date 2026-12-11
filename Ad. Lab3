@@ -2,3 +2,5 @@ Zawartość klas na diagramiwe wyczerpująca, warto jednak uzupełn ic typy atry
 Relacje umieszczone na diagramie n ie zostały nazwane, stąd problemy z interpretacja zależności liczbowych.
 Kierunek zaproponowanej relacji Nauczyciel - Kurs nakazywałby postawic "1" przy Nauczycielu, nie odwrotnie.
 Z kolei, relacja agregacji Sala - Kurs prosiłaby się o postawienie 1..* lub 0..* przy Kursie.
+Wreszcie, w relacji Materiał - Kurs znaczek kompozycji (romb) powinien na pewno stać przy materiale.
+Proszę poprawić diagram.
